@@ -307,3 +307,16 @@ body {
     flex: 1;
   }
 }
+
+/* date input 폰트 통일 */
+input[type="date"] {
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+/* 날짜 아이콘 클릭 영역도 맞추기 (크롬 계열) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}
