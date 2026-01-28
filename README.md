@@ -43,6 +43,6 @@ todo-app/
 ├ style.css    # 레이아웃 및 컴포넌트 스타일
 ├ app.js       # 상태 관리 및 이벤트 로직
 └ README.md    # 프로젝트 설명 문서
-
+```
 
 
